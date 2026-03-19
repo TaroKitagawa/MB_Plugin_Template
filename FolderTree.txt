@@ -1,0 +1,25 @@
+Project
+├── main.py
+├── data
+│   ├── CSV、JSONなどのデータ置き場
+│   ├── config.json
+│   ├── data_csv.csv
+│   └── data_json.json
+├── libs
+│   ├── __init__.py
+│   ├── functions.py
+│   └── 通常のPythonライブラリを置く
+├── mb_libs
+│   ├── MB用のPythonライブラリを置く
+│   ├── __init__.py
+│   └── mb_functions.py
+├── resources
+│   ├── icons
+│   │   └── Sample.ico
+│   ├── images
+│   │   └── Sample.png
+│   └── 画像やアイコンなどの素材を置く
+└── ui
+    ├── GUIのPythonを置く
+    ├── __init__.py
+    └── ui.py
